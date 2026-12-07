@@ -1,0 +1,551 @@
+[
+  {
+    "name": "2 相位教学方案",
+    "approaches": {
+      "N": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 860,
+        "speed": 35,
+        "turns": {
+          "L": 0,
+          "S": 100,
+          "R": 0
+        }
+      },
+      "E": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 540,
+        "speed": 35,
+        "turns": {
+          "L": 0,
+          "S": 100,
+          "R": 0
+        }
+      },
+      "S": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 780,
+        "speed": 35,
+        "turns": {
+          "L": 0,
+          "S": 100,
+          "R": 0
+        }
+      },
+      "W": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 460,
+        "speed": 35,
+        "turns": {
+          "L": 0,
+          "S": 100,
+          "R": 0
+        }
+      }
+    },
+    "phases": [
+      {
+        "name": "南北直行",
+        "moves": [
+          "NS",
+          "SS"
+        ],
+        "min": 10,
+        "max": 39,
+        "fixed": 25
+      },
+      {
+        "name": "东西直行",
+        "moves": [
+          "ES",
+          "WS"
+        ],
+        "min": 9,
+        "max": 32,
+        "fixed": 16
+      }
+    ],
+    "yellow": 3,
+    "allRed": 2,
+    "duration": 180,
+    "warmup": 15,
+    "seed": 2026,
+    "weights": {
+      "queue": 1,
+      "wait": 0.35,
+      "stop": 0.25,
+      "flow": 0.6,
+      "switch": 0.15
+    },
+    "train": {
+      "episodes": 160,
+      "alpha": 0.25,
+      "gamma": 0.94,
+      "epsilon": 0.85,
+      "decay": 0.985,
+      "trainSeed": 7400
+    }
+  },
+  {
+    "name": "3 相位教学方案",
+    "approaches": {
+      "N": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 860,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "E": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 540,
+        "speed": 35,
+        "turns": {
+          "L": 0,
+          "S": 100,
+          "R": 0
+        }
+      },
+      "S": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 780,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "W": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 460,
+        "speed": 35,
+        "turns": {
+          "L": 0,
+          "S": 100,
+          "R": 0
+        }
+      }
+    },
+    "phases": [
+      {
+        "name": "南北直行",
+        "moves": [
+          "NS",
+          "SS"
+        ],
+        "min": 10,
+        "max": 39,
+        "fixed": 25
+      },
+      {
+        "name": "东西直行",
+        "moves": [
+          "ES",
+          "WS"
+        ],
+        "min": 9,
+        "max": 32,
+        "fixed": 16
+      },
+      {
+        "name": "南北左转",
+        "moves": [
+          "NL",
+          "SL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 9
+      }
+    ],
+    "yellow": 3,
+    "allRed": 2,
+    "duration": 180,
+    "warmup": 15,
+    "seed": 2026,
+    "weights": {
+      "queue": 1,
+      "wait": 0.35,
+      "stop": 0.25,
+      "flow": 0.6,
+      "switch": 0.15
+    },
+    "train": {
+      "episodes": 160,
+      "alpha": 0.25,
+      "gamma": 0.94,
+      "epsilon": 0.85,
+      "decay": 0.985,
+      "trainSeed": 7400
+    }
+  },
+  {
+    "name": "4 相位教学方案",
+    "approaches": {
+      "N": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 860,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "E": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 540,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "S": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 780,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "W": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 460,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      }
+    },
+    "phases": [
+      {
+        "name": "南北直行",
+        "moves": [
+          "NS",
+          "SS"
+        ],
+        "min": 10,
+        "max": 39,
+        "fixed": 25
+      },
+      {
+        "name": "东西直行",
+        "moves": [
+          "ES",
+          "WS"
+        ],
+        "min": 9,
+        "max": 32,
+        "fixed": 16
+      },
+      {
+        "name": "南北左转",
+        "moves": [
+          "NL",
+          "SL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 9
+      },
+      {
+        "name": "东西左转",
+        "moves": [
+          "EL",
+          "WL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 9
+      }
+    ],
+    "yellow": 3,
+    "allRed": 2,
+    "duration": 180,
+    "warmup": 15,
+    "seed": 2026,
+    "weights": {
+      "queue": 1,
+      "wait": 0.35,
+      "stop": 0.25,
+      "flow": 0.6,
+      "switch": 0.15
+    },
+    "train": {
+      "episodes": 160,
+      "alpha": 0.25,
+      "gamma": 0.94,
+      "epsilon": 0.85,
+      "decay": 0.985,
+      "trainSeed": 7400
+    }
+  },
+  {
+    "name": "5 相位教学方案",
+    "approaches": {
+      "N": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 860,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "E": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 540,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "S": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 780,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "W": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 460,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      }
+    },
+    "phases": [
+      {
+        "name": "南北直行",
+        "moves": [
+          "NS",
+          "SS"
+        ],
+        "min": 10,
+        "max": 39,
+        "fixed": 25
+      },
+      {
+        "name": "东西直行",
+        "moves": [
+          "ES",
+          "WS"
+        ],
+        "min": 9,
+        "max": 32,
+        "fixed": 16
+      },
+      {
+        "name": "北进口左转",
+        "moves": [
+          "NL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 8
+      },
+      {
+        "name": "东西左转",
+        "moves": [
+          "EL",
+          "WL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 9
+      },
+      {
+        "name": "南进口左转",
+        "moves": [
+          "SL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 8
+      }
+    ],
+    "yellow": 3,
+    "allRed": 2,
+    "duration": 180,
+    "warmup": 15,
+    "seed": 2026,
+    "weights": {
+      "queue": 1,
+      "wait": 0.35,
+      "stop": 0.25,
+      "flow": 0.6,
+      "switch": 0.15
+    },
+    "train": {
+      "episodes": 160,
+      "alpha": 0.25,
+      "gamma": 0.94,
+      "epsilon": 0.85,
+      "decay": 0.985,
+      "trainSeed": 7400
+    }
+  },
+  {
+    "name": "6 相位教学方案",
+    "approaches": {
+      "N": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 860,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "E": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 540,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "S": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 780,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      },
+      "W": {
+        "lanes": 2,
+        "length": 110,
+        "rate": 460,
+        "speed": 35,
+        "turns": {
+          "L": 20,
+          "S": 80,
+          "R": 0
+        }
+      }
+    },
+    "phases": [
+      {
+        "name": "南北直行",
+        "moves": [
+          "NS",
+          "SS"
+        ],
+        "min": 10,
+        "max": 39,
+        "fixed": 25
+      },
+      {
+        "name": "东西直行",
+        "moves": [
+          "ES",
+          "WS"
+        ],
+        "min": 9,
+        "max": 32,
+        "fixed": 16
+      },
+      {
+        "name": "北进口左转",
+        "moves": [
+          "NL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 8
+      },
+      {
+        "name": "东进口左转",
+        "moves": [
+          "EL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 8
+      },
+      {
+        "name": "南进口左转",
+        "moves": [
+          "SL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 8
+      },
+      {
+        "name": "西进口左转",
+        "moves": [
+          "WL"
+        ],
+        "min": 6,
+        "max": 20,
+        "fixed": 8
+      }
+    ],
+    "yellow": 3,
+    "allRed": 2,
+    "duration": 180,
+    "warmup": 15,
+    "seed": 2026,
+    "weights": {
+      "queue": 1,
+      "wait": 0.35,
+      "stop": 0.25,
+      "flow": 0.6,
+      "switch": 0.15
+    },
+    "train": {
+      "episodes": 160,
+      "alpha": 0.25,
+      "gamma": 0.94,
+      "epsilon": 0.85,
+      "decay": 0.985,
+      "trainSeed": 7400
+    }
+  }
+]
